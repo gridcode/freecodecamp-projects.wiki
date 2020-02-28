@@ -13,7 +13,7 @@ Jump to [solution](#tribute)
 
 <a name="tribute"></a>
 Solution:
-[GitHub](#tribute)
+[GitHub](https://github.com/gridcode/freecodecamp-projects/tree/master/01-tribute-page)
 
 ## Build a Survey Form
 Jump to [solution](#survey)
@@ -38,7 +38,7 @@ Jump to [solution](#survey)
 
 <a name="survey"></a>
 Solution:
-[GitHub](https://github.com/gridcode/freecodecamp-projects/tree/master/01-tribute-page)
+[GitHub](https://github.com/gridcode/freecodecamp-projects/tree/master/02-survey-form)
 
 ## Build a Product Landing Page
 Jump to [solution](#product)
