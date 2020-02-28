@@ -104,7 +104,7 @@ Jump to [solution](#documentation)
 
 <a name="documentation"></a>
 Solution:
-[GitHub](#documentation)
+[GitHub](https://github.com/gridcode/freecodecamp-projects/tree/master/04-technical-docs)
 
 ## Build a Personal Portfolio Webpage
 Jump to [solution](#portfolio)
