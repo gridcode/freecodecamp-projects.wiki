@@ -107,8 +107,4 @@ Solution:
 [GitHub](https://github.com/gridcode/freecodecamp-projects/tree/master/04-technical-docs)
 
 ## Build a Personal Portfolio Webpage
-Jump to [solution](#portfolio)
-
-<a name="portfolio"></a>
-Solution:
-[GitHub](#portfolio)
+[Portfolio](http://fayazsayed.com)
