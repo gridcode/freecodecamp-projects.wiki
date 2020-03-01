@@ -1,2 +1,2 @@
 [Web design Projects](https://github.com/gridcode/freecodecamp-projects/wiki/Responsive-Web-Design-Projects) | 
-[Front End library Projects](https://www.freecodecamp.org/learn/front-end-libraries/front-end-libraries-projects/)
+[Front End library Projects](https://github.com/gridcode/freecodecamp-projects/wiki/Front-End-Libraries-Projects)
